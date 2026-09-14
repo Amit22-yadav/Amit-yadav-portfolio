@@ -22,14 +22,15 @@ export default function Hero() {
             {...fadeUp(0.15)}
             className="mt-3 text-xl md:text-2xl text-gray-300"
           >
-            Blockchain & Backend Engineer · <span className="text-accent">Go</span> ·{' '}
-            <span className="text-accent2">Rust</span> · Distributed Systems
+            Systems Software Engineer · <span className="text-accent2">Rust</span> ·{' '}
+            <span className="text-accent">Linux</span> · Distributed Systems
           </motion.h2>
 
           <motion.p {...fadeUp(0.25)} className="mt-6 text-gray-400 max-w-xl leading-relaxed">
-            4+ years shipping production systems across consensus engines, EVM internals,
-            and high-throughput Rust services. I work on the deep parts — slashing logic,
-            BFT quorum, gas metering, lock-free hot paths — where{' '}
+            4+ years building performance-critical software in Rust and Go. Currently developing
+            Linux-based runtime infrastructure for containerized AI workloads — large-model
+            distribution, parallel HTTP downloads, streaming SHA-256 verification, and runtime
+            profiling — where{' '}
             <span className="text-white font-semibold">correctness is the feature</span>.
           </motion.p>
 
@@ -45,6 +46,14 @@ export default function Hero() {
               className="inline-flex items-center gap-2 border border-white/15 hover:border-accent text-gray-200 px-5 py-2.5 rounded-lg transition-colors"
             >
               <FiMail /> Get in touch
+            </a>
+            <a
+              href="https://drive.google.com/file/d/1Uq6rBZV5gcnRZxaYdHvB3IFNaysdIMAs/view?usp=sharing"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 border border-white/15 hover:border-accent text-gray-200 px-5 py-2.5 rounded-lg transition-colors"
+            >
+              <FiDownload /> Resume
             </a>
           </motion.div>
 
@@ -72,7 +81,7 @@ export default function Hero() {
 
 <span className="text-pink-400">let</span> me = Engineer {`{`}
   name: <span className="text-yellow-300">"Amit"</span>,
-  stack: <span className="text-yellow-300">vec!</span>[Rust, Go, Solidity],
+  stack: <span className="text-yellow-300">vec!</span>[Rust, Go, Linux],
   years: <span className="text-yellow-300">4</span>,
 {`}`};<span className="cursor-blink">▌</span>
             </pre>

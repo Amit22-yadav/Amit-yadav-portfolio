@@ -4,40 +4,27 @@ import { fadeUp } from '../utils/motion.jsx';
 
 const projects = [
   {
+    title: 'AI Model-Pull Pipeline',
+    blurb: 'Parallel HTTP range-based model downloads with inline SHA-256 verification. Benchmark on llama3.1:70b: ~39% lower total CPU and ~61% lower system CPU vs Docker, peak RSS ~86 MiB vs ~316 MiB.',
+    tech: ['Rust', 'Tokio', 'Linux', 'SHA-256'],
+    featured: true,
+  },
+  {
     title: 'Rust Matching Engine',
     blurb: 'Limit & market orders on a price-time priority book. 728K orders/sec sustained, 1M+/sec burst on commodity hardware.',
     tech: ['Rust', 'Tokio', 'criterion'],
     featured: true,
   },
   {
-    title: 'Hydragon Slashing Module',
-    blurb: 'PolyBFT validator slashing with double-sign detection and on-chain submission. 5 merged PRs to the consensus layer.',
-    tech: ['Go', 'PolyBFT', 'Solidity'],
+    title: 'Hydragon Consensus & Quorum Fix',
+    blurb: 'Fault-detection and validator-penalty logic for a BFT consensus system, plus a fix for a quorum-calculation bug that stalled block production.',
+    tech: ['Go', 'distributed consensus', 'libp2p'],
     links: { github: 'https://github.com/Hydra-Chain/hydragon-node/pull/122' },
   },
   {
-    title: 'EVM Hard-Fork Upgrade',
-    blurb: 'Upgraded Hydragon EVM across London → Paris → Shanghai. Implemented EIP-4399 (PREVRANDAO), 3855 (PUSH0), 3860 (initcode), 3651 (warm COINBASE).',
-    tech: ['Go', 'EVM', 'Geth'],
-    links: { github: 'https://github.com/Hydra-Chain/hydragon-node/pull/123' },
-  },
-  {
-    title: 'HYDRO Sui Move Suite',
-    blurb: 'Token, Migration, Vesting, Staking, Rewards — 5 production contracts deployed to Sui mainnet, powering the HYDRO token economy.',
-    tech: ['Sui Move'],
-    links: { external: 'https://suiscan.xyz/mainnet/object/0x4bb07b086c13bda7af26b9872fa8c4b460a9c0479cde6a63de4b9d29ea0ec99a/contracts' },
-  },
-  {
-    title: '5ireChain ESG Pallet',
-    blurb: 'Substrate/FRAME validator-scoring pallet adjusting block rewards by Sustainability Score. Validated end-to-end on a multi-validator testnet.',
-    tech: ['Rust', 'Substrate', 'FRAME'],
-    links: { github: 'https://github.com/5ire-tech/5ireChain/tree/master/frame/esg', external: 'https://explorer.5ire.network' },
-  },
-  {
-    title: 'VINE Chain L1 Bootstrap',
-    blurb: 'Bootstrapped a Substrate L1 from scratch — chain spec, genesis config, NPOS validator set, forkless runtime upgrades.',
-    tech: ['Substrate', 'NPOS'],
-    links: { external: 'https://vne.network' },
+    title: 'Earlier Protocol Engineering',
+    blurb: 'Production smart contracts and EVM/Substrate runtime integrations across multiple L1 chains, including consensus-pallet and cross-chain compatibility work.',
+    tech: ['Sui Move', 'Substrate', 'EVM'],
   },
 ];
 

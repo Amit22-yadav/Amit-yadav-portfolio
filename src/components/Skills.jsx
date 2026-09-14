@@ -4,27 +4,27 @@ import { fadeUp, stagger } from '../utils/motion.jsx';
 const groups = [
   {
     title: 'Languages',
-    items: ['Rust', 'Go', 'Solidity', 'Sui Move', 'Python', 'PyTeal', 'C++', 'SQL'],
+    items: ['Rust', 'Go', 'Python', 'SQL'],
   },
   {
-    title: 'Blockchain',
-    items: ['Substrate', 'FRAME', 'Frontier (EVM)', 'PolyBFT', 'EVM internals', 'Sui', 'Algorand', 'Cosmos SDK', 'libp2p'],
+    title: 'Systems',
+    items: ['Tokio', 'async/await', 'multithreading', 'synchronization', 'Linux system programming'],
   },
   {
-    title: 'Smart Contracts',
-    items: ['ERC-20', 'Staking', 'Vesting', 'Governance', 'Token Migration', 'Rewards', 'Slashing'],
+    title: 'Linux & Containers',
+    items: ['Docker', 'containerd', 'runc', 'cgroups', 'namespaces', 'inotify', 'strace', '/proc', 'EROFS'],
   },
   {
-    title: 'Backend & Systems',
-    items: ['Tokio', 'async Rust', 'criterion', 'REST APIs', 'Docker', 'gRPC'],
+    title: 'Networking',
+    items: ['HTTP/HTTPS', 'HTTP Range Requests', 'TCP/IP', 'REST APIs', 'P2P networking'],
   },
   {
-    title: 'Cloud & Data',
-    items: ['AWS Lambda', 'AppSync', 'S3', 'SNS', 'PostgreSQL', 'DynamoDB'],
+    title: 'Storage & Performance',
+    items: ['SHA-256', 'content-addressed storage', 'deduplication', 'chunking', 'criterion', 'CPU/RSS/I/O profiling'],
   },
   {
-    title: 'Tools',
-    items: ['Git', 'GitHub', 'GitLab', 'Bitbucket', 'Jira', 'Linux'],
+    title: 'Distributed Systems & Cloud',
+    items: ['Consensus', 'fault tolerance', 'quorum', 'AWS (Lambda, S3, SNS)', 'PostgreSQL', 'DynamoDB'],
   },
 ];
 

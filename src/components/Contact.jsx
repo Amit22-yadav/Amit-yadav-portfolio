@@ -11,8 +11,8 @@ export default function Contact() {
           Let's build something.
         </motion.h2>
         <motion.p {...fadeUp(0.1)} className="text-gray-400 mb-10 leading-relaxed">
-          I'm open to Backend / Protocol / Blockchain Engineer roles. If you're working on
-          consensus, Rust at scale, or systems where correctness matters — get in touch.
+          I'm open to Systems / Rust / Infrastructure Engineer roles. If you're working on
+          Linux runtimes, distributed systems, or performance-critical Rust — get in touch.
         </motion.p>
 
         <motion.a

@@ -1,7 +1,7 @@
 const tags = [
-  'Rust', 'Go', 'Solidity', 'Sui Move', 'PolyBFT', 'Substrate', 'FRAME',
-  'Frontier EVM', 'Tokio', 'libp2p', 'Geth', 'PyTeal', 'Algorand',
-  'Consensus', 'BFT', 'Slashing', 'EIP-4399', 'EIP-3855', 'AWS', 'PostgreSQL',
+  'Rust', 'Go', 'Linux', 'Tokio', 'Docker', 'containerd', 'runc',
+  'SHA-256', 'HTTP Range Requests', '/proc', 'strace', 'inotify', 'EROFS',
+  'Consensus', 'BFT', 'libp2p', 'Substrate', 'AWS', 'PostgreSQL',
 ];
 
 export default function Marquee() {

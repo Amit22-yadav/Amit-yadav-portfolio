@@ -4,8 +4,8 @@ import { fadeUp } from '../utils/motion.jsx';
 const stats = [
   { value: '4+', label: 'Years backend' },
   { value: '728K', label: 'Orders/sec (Rust)' },
-  { value: '5', label: 'Sui Move contracts shipped' },
-  { value: '4', label: 'EIPs implemented' },
+  { value: '~39%', label: 'Lower CPU vs Docker (benchmark)' },
+  { value: '~61%', label: 'Lower system CPU (benchmark)' },
 ];
 
 export default function About() {
@@ -20,24 +20,26 @@ export default function About() {
         <div className="grid md:grid-cols-3 gap-10">
           <motion.div {...fadeUp(0.1)} className="md:col-span-2 text-gray-300 leading-relaxed space-y-4">
             <p>
-              Backend engineer with 4+ years of production experience in Go, Rust, blockchain
-              protocol engineering, and distributed systems.
+              Systems Software Engineer with 4+ years of experience building performance-critical
+              software in Rust and Go.
             </p>
             <p>
-              I build the deep, unglamorous parts of distributed systems — consensus engines,
-              EVM internals, peer networking, and lock-free data structures. The bugs that
-              stop block production at 3 AM, the gas-metering edges, the slashing logic that
-              has to be correct the first time.
+              At <span className="text-accent">Tinkerblox</span>, I'm developing Linux-based
+              runtime infrastructure for containerized AI workloads — large-model distribution,
+              parallel HTTP downloads, streaming SHA-256 verification, and runtime profiling with{' '}
+              <span className="text-white font-semibold">/proc</span> and{' '}
+              <span className="text-white font-semibold">strace</span>. The kind of work where a
+              benchmark either holds up under scrutiny or it doesn't.
             </p>
             <p>
-              At <span className="text-accent">Antier Solutions</span>, I've shipped on PolyBFT
-              (Hydragon), Substrate L1s (5ireChain, SaitaChain, VINE), Sui Move contracts at
-              mainnet scale, and most recently a Rust matching engine doing seven figures of
-              orders per second on commodity hardware.
+              Before that, at <span className="text-accent">Antier Solutions</span>, I built a
+              Rust order-matching engine sustaining 728K+ orders/sec, and shipped distributed-systems
+              and networking work on a Byzantine fault-tolerant consensus protocol — quorum bugs,
+              peer persistence, fault detection.
             </p>
             <p>
-              I'm looking for an environment where I can go deeper on Rust at scale, distributed
-              systems, and a single product I can grow with over time.
+              I'm looking for an environment where I can go deeper on Rust at scale, Linux systems,
+              and a single infrastructure product I can grow with over time.
             </p>
           </motion.div>
 
